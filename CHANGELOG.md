@@ -1,5 +1,8 @@
 # Sürüm geçmişi
 
+## v1.2.2 (2026-12-26)
+- 12 önemli blog yazısı 530-830 kelimeye uzatıldı (panelde "Hazır yazıları ekle" ile yenilenir)
+
 ## v1.2.1 (2026-12-26)
 - Panelde son güncelleme tarihi ve saati, kenar menüde sürüm numarası
 
