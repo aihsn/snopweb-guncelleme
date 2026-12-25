@@ -1,0 +1,14 @@
+# Sürüm geçmişi
+
+## v1.2.0 (2026-12-26)
+- 12 önemli blog yazısı uzatıldı (panelde "Hazır yazıları ekle" ile yenilenir)
+- Panelde sürüm numarası ve "yeni sürüm hazır" bildirimi
+
+## v1.1.0 (2026-12-26)
+- Her adres yalnızca kendi sayfasını gönderir (sayfa boyutu küçüldü)
+- Ana sayfa başlığı ve H1 güncellendi
+- 50 yeni blog yazısı ve kapak görselleri
+- Alttaki CTA bölümü düzeltildi
+- Panelde tek tuşla güncelleme
+
+Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresindeki "main" kelimesini sürüm etiketiyle (ör. v1.1.0) değiştirin ve panelden güncellemeyi uygulayın.
