@@ -1,5 +1,8 @@
 # Sürüm geçmişi
 
+## v1.2.1 (2026-12-26)
+- Panelde son güncelleme tarihi ve saati, kenar menüde sürüm numarası
+
 ## v1.2.0 (2026-12-26)
 - 12 önemli blog yazısı uzatıldı (panelde "Hazır yazıları ekle" ile yenilenir)
 - Panelde sürüm numarası ve "yeni sürüm hazır" bildirimi
