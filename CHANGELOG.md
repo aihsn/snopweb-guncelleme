@@ -1,5 +1,8 @@
 # Sürüm geçmişi
 
+## v1.2.3 (2026-12-26)
+- Google'da aynı sayfanın tekrar görünmesi önlendi: /olustur/N adresleri dizinden çıkarıldı, canonical /olustur
+
 ## v1.2.2 (2026-12-26)
 - 12 önemli blog yazısı 530-830 kelimeye uzatıldı (panelde "Hazır yazıları ekle" ile yenilenir)
 
