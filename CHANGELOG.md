@@ -14,4 +14,4 @@
 - Alttaki CTA bölümü düzeltildi
 - Panelde tek tuşla güncelleme
 
-Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresindeki "main" kelimesini sürüm etiketiyle (ör. v1.1.0) değiştirin ve panelden güncellemeyi uygulayın.
+Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini surumler/paket-vX.Y.Z.zip dosyasına çevirip panelden güncellemeyi uygulayın (örn. .../main/surumler/paket-v1.2.1.zip). Her yeni sürümün kopyası surumler klasörüne eklenir.
