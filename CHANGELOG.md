@@ -27,3 +27,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.1 (2026-12-26)
 - Referanslar: Analytic Street ve Kesoğlu Nakliyat site görselleriyle eklendi.
+
+## v1.3.2 (2026-12-26)
+- Referanslar bağlantısı düzeltildi.
