@@ -75,3 +75,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.17 (2026-12-26)
 - Tüm butonlar tam yuvarlak (hap) biçimine alındı.
+
+## v1.3.18 (2026-12-26)
+- Buton köşeleri eski haline döndürüldü.
