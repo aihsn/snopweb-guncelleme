@@ -78,3 +78,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.18 (2026-12-26)
 - Buton köşeleri eski haline döndürüldü.
+
+## v1.3.19 (2026-12-26)
+- Anasayfa butonları: Ücretsiz Başlayın.
