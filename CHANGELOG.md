@@ -81,3 +81,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.19 (2026-12-26)
 - Anasayfa butonları: Ücretsiz Başlayın.
+
+## v1.3.20 (2026-12-26)
+- Üst menü butonu: Ücretsiz Başlayın.
