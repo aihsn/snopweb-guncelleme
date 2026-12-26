@@ -72,3 +72,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.16 (2026-12-26)
 - İmleç şeffaf beyaz cam 3D.
+
+## v1.3.17 (2026-12-26)
+- Tüm butonlar tam yuvarlak (hap) biçimine alındı.
