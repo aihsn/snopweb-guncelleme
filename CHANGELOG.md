@@ -66,3 +66,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.14 (2026-12-26)
 - İmleç: ortadaki koyu iz kaldırıldı, 3D kalınlık eklendi.
+
+## v1.3.15 (2026-12-26)
+- İmleç tek renk (yeşil) 3D.
