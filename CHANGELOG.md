@@ -54,3 +54,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.10 (2026-12-26)
 - İmleç cam (glass) efektli 3D görünüm.
+
+## v1.3.11 (2026-12-26)
+- İmleç daha küçük ve yumuşak köşeli.
