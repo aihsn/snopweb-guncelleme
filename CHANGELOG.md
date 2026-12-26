@@ -63,3 +63,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.13 (2026-12-26)
 - İmleç daha şeffaf cam efekti.
+
+## v1.3.14 (2026-12-26)
+- İmleç: ortadaki koyu iz kaldırıldı, 3D kalınlık eklendi.
