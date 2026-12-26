@@ -87,3 +87,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.21 (2026-12-26)
 - Buton yazıları inceltildi.
+
+## v1.3.22 (2026-12-26)
+- İmleç küçültüldü.
