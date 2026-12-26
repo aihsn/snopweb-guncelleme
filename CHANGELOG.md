@@ -36,3 +36,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.4 (2026-12-26)
 - Referanslar ana menüye eklendi.
+
+## v1.3.5 (2026-12-26)
+- Google etiketi (GTM-NKZK6F8V) eklendi; çerez onay penceresi (Kabul et / Reddet) ve güncellenmiş çerez metinleri.
