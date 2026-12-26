@@ -69,3 +69,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.15 (2026-12-26)
 - İmleç tek renk (yeşil) 3D.
+
+## v1.3.16 (2026-12-26)
+- İmleç şeffaf beyaz cam 3D.
