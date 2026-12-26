@@ -39,3 +39,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.5 (2026-12-26)
 - Google etiketi (GTM-NKZK6F8V) eklendi; çerez onay penceresi (Kabul et / Reddet) ve güncellenmiş çerez metinleri.
+
+## v1.3.6 (2026-12-26)
+- Site Oluştur sayfasındaki tanıtım kartı mobilde gizlendi.
