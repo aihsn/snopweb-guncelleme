@@ -30,3 +30,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.2 (2026-12-26)
 - Referanslar bağlantısı düzeltildi.
+
+## v1.3.3 (2026-12-26)
+- Referanslar: yüklenen site görseli üstten kırpılır; En üste / En alta taşı düğmeleri.
