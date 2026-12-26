@@ -42,3 +42,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.6 (2026-12-26)
 - Site Oluştur sayfasındaki tanıtım kartı mobilde gizlendi.
+
+## v1.3.7 (2026-12-26)
+- Site Oluştur: tanıtım kartı mobilde formun altında gösterilir.
