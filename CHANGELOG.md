@@ -51,3 +51,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.9 (2026-12-26)
 - İmleç animasyonu yalnızca soldaki menü kartında.
+
+## v1.3.10 (2026-12-26)
+- İmleç cam (glass) efektli 3D görünüm.
