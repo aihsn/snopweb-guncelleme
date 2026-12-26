@@ -45,3 +45,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.7 (2026-12-26)
 - Site Oluştur: tanıtım kartı mobilde formun altında gösterilir.
+
+## v1.3.8 (2026-12-26)
+- Anasayfa görselinde imleç animasyonu.
