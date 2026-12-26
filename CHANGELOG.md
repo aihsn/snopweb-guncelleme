@@ -48,3 +48,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.8 (2026-12-26)
 - Anasayfa görselinde imleç animasyonu.
+
+## v1.3.9 (2026-12-26)
+- İmleç animasyonu yalnızca soldaki menü kartında.
