@@ -21,3 +21,6 @@
 - Panelde tek tuşla güncelleme
 
 Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini surumler/paket-vX.Y.Z.zip dosyasına çevirip panelden güncellemeyi uygulayın (örn. .../main/surumler/paket-v1.2.1.zip). Her yeni sürümün kopyası surumler klasörüne eklenir.
+
+## v1.3.0 (2026-12-26)
+- Yeni Referanslar sayfası; Yönetim > Referanslar bölümünden eklenir, düzenlenir, sıralanır.
