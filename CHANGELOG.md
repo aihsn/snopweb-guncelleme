@@ -93,3 +93,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.23 (2026-12-26)
 - İmleç biraz daha küçültüldü.
+
+## v1.3.24 (2026-12-27)
+- Blog yazılarında tek H1; hafif 404 sayfası; /favicon.ico adresi.
