@@ -96,3 +96,6 @@ Eski bir sürüme dönmek için ayarlar.php içindeki guncelleme_url adresini su
 
 ## v1.3.24 (2026-12-27)
 - Blog yazılarında tek H1; hafif 404 sayfası; /favicon.ico adresi.
+
+## v1.3.25 (2026-12-28)
+- Sağ alttaki WhatsApp kutusu koyu temaya ve WhatsApp yazı tipine alındı.
